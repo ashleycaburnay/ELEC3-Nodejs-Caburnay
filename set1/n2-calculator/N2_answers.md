@@ -12,9 +12,9 @@ module.exports is used to export functions or values from a file, while require(
 
 process.argv allows the program to receive command-line arguments. It is used to get the operation and numbers entered by the user in the terminal.
 
-## 4. What is the purpose of the fs and path modules?
+## 4. What is the purpose of the os and path modules?
 
-The fs module is used to work with files, while the path module helps manage file and directory paths. Both are built-in Node.js modules.
+The os module provides information about the operating system, while the path module helps manage file and directory paths. Both are built-in Node.js modules.
 
 ## 5. How does the calculator handle division by zero?
 
