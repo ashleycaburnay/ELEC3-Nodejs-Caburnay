@@ -27,3 +27,7 @@ The File Manager can create, read, update, delete, and list text files. It also 
 ## 7. What did you learn from this activity?
 
 I learned how to use the fs and path modules in Node.js to manage files. I also learned how to use command-line arguments to perform different file operations.
+
+## 8. Testing
+
+All commands were tested successfully. The program can create, read, update, delete, and list text files. It also displays an error message when a file does not exist.
