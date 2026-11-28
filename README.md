@@ -7,7 +7,9 @@
 
 ### N1 - Project Setup and npm
 Node.js project setup using npm and package management.
-
+- Completed npm initialization and package installation.
+- Installed cowsay and nodemon.
+- Configured the start script and tested the application.
 ### N2 - Modular Calculator
 A calculator application using Node.js modules.
 
