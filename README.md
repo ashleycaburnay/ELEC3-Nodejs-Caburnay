@@ -1,71 +1,84 @@
-ELEC3 - Node.js Programming
+# ELEC3 - Node.js
 
-Student Name: Ashley Mae Caburnay
-Section: IV-BSIT-A
-Course: ELEC3 - Node.js Programming
+*Name:* Ashley Mae Caburnay  
+*Section:* IV-BSIT A
 
-Repository Description
+This repository contains my Node.js programming activities, exercises, and projects for ELEC 3.
 
-This repository contains my Node.js programming activities. Each activity demonstrates different programming concepts, including project setup, package management, modules, file handling, and other Node.js functionalities.
+---
 
-Set 1 - Basic Node.js Activities
+## Set 1
 
-Branch: main
+### N1 - Node.js Setup
+[View Activity](set1/n1-setup/)
 
-Activity	Description	Link
-N1 - Project Setup and Package Management	Setting up a Node.js project and learning basic Node.js commands.	Open N1
-N2 - Modular Calculator	Creating a calculator using separate JavaScript modules.	Open N2
-N3 - File Manager	Creating, reading, updating, deleting, and listing files using Node.js.	Open N3
+### N2 - Modular Calculator
+[View Activity](set1/n2-calculator/)
 
-Pull Requests
+### N3 - File Manager
+[View Activity](set1/n3-file-manager/)
 
-* N1 - Project Setup
-* N2 - Modular Calculator
-* N3 - File Manager
+---
 
-View All Pull Requests
+## Set 1 - Pull Requests
 
-How to Run the Activities
+### N1 - Node.js Setup
+[View Pull Request #1](pull/1)
 
-1. Install Node.js.
-2. Clone this repository:
+### N2 - Modular Calculator
+[View Pull Request #2](pull/2)
 
-git clone https://github.com/ashleycaburnay/ELEC3-Nodejs-Caburnay.git
+### N3 - File Manager
+[View Pull Request #3](pull/3)
 
-3. Open the repository folder:
+---
 
-cd ELEC3-Nodejs-Caburnay
+## Set 2
 
-4. Open the activity folder you want to run.
+### N4 - Node.js Server
+[View Activity](set2/n4-server/)
 
-N1 - Project Setup
+### N5 - REST API
+[View Activity](set2/n5-api/)
 
-cd set1/n1-setup
+### N6 - Middleware
+[View Activity](set2/n6-middleware/)
 
-Follow the instructions provided in the activity.
+---
 
-N2 - Modular Calculator
+## Set 2 - Pull Requests
 
-cd set1/n2-calculator
+### N4 - Node.js Server
+[View Pull Requests](pulls)
 
-Run the calculator using the appropriate commands provided in the activity.
+### N5 - REST API
+[View Pull Requests](pulls)
 
-N3 - File Manager
+### N6 - Middleware
+[View Pull Requests](pulls)
 
-cd set1/n3-file-manager
+---
 
-Run the file manager using the commands provided in the activity.
+## Repository
 
-Technologies Used
+[View GitHub Repository](https://github.com/ashleycaburnay/ELEC3-Nodejs-Caburnay)
 
-* Node.js
-* JavaScript
-* npm
-* Git
-* GitHub
-* Visual Studio Code
+[View All Pull Requests](https://github.com/ashleycaburnay/ELEC3-Nodejs-Caburnay/pulls)
 
-⸻
+---
 
-Submitted by: Ashley Mae Caburnay
-Section: IV-BSIT-A
+## Technologies Used
+
+- Node.js
+- JavaScript
+- npm
+- Git
+- GitHub
+- Visual Studio Code
+
+---
+
+## Author
+
+Ashley Mae Caburnay  
+IV-BSIT A
