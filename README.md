@@ -13,7 +13,11 @@ Node.js project setup using npm and package management.
 - How to run the N1 project using npm start.
 ### N2 - Modular Calculator
 A calculator application using Node.js modules.
-
+- Created a modular calculator using Node.js.
+- Implemented addition, subtraction, multiplication, division, and average.
+- Used module.exports and require() to organize functions.
+- Used command-line arguments through process.argv.
+- Added error handling for invalid operations and division by zero.
 ### N3 - File Manager
 A file management application using the fs and path modules.
 
